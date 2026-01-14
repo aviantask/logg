@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+src/logg/__init__.py
+src/logg/cli.py
+src/logg.egg-info/PKG-INFO
+src/logg.egg-info/SOURCES.txt
+src/logg.egg-info/dependency_links.txt
+src/logg.egg-info/entry_points.txt
+src/logg.egg-info/top_level.txt

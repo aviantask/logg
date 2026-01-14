@@ -1,0 +1,2 @@
+[console_scripts]
+logg = logg.cli:main

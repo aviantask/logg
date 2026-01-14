@@ -1,0 +1,4 @@
+{
+    "viewer": "glow",
+    "viewer_args": ["--pager"]
+}

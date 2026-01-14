@@ -1,0 +1,16 @@
+Metadata-Version: 2.4
+Name: logg
+Version: 0.1.0
+Summary: A simplified local version of LogSeq
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+
+# Logg
+
+A highly simplified version of LogSeq which is fully local.
+
+## Features
+- Daily journals: `YYYY-MM-DD.md`
+- Indented content grouped by level 1 headings.
+- Tags: `::tag1,tag2::` at the end of level 1 headings.
+- Tag extraction: Group related content into `$TAG.md` files.

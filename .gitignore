@@ -1,0 +1,8 @@
+# Project specific
+journals/
+tags/
+todo/
+
+# Pythong
+venv/
+__pycache__/
